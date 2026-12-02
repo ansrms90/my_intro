@@ -1,12 +1,82 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>자기소개</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="MUNIR | 홈페이지 리뉴얼에 집중하는 웹 개발자. 기존 웹사이트의 디자인, 사용성, 모바일 경험을 개선하고 운영하기 쉬운 웹사이트를 만듭니다.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MUNIR | 홈페이지 리뉴얼 웹 개발자">
+  <meta property="og:description" content="오래된 홈페이지에 새로운 가능성을. 기획부터 디자인, 개발, 배포까지.">
+  <meta property="og:url" content="https://munir.cloud/">
+  <title>MUNIR | 홈페이지 리뉴얼 웹 개발자</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/index.css">
+  <script src="./js/index.js" defer></script>
 </head>
 <body>
-    <a href="./projects.html">Projects</a>
-    
+  <a href="#main" class="skip-link">본문으로 바로가기</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="MUNIR 홈페이지"><span class="brand-symbol">M<span>.</span></span><span class="brand-word">MUNIR</span></a>
+      <nav class="desktop-nav" aria-label="주 메뉴">
+        <a class="active" href="#home" aria-current="page">Home</a>
+        <a href="#services">Services</a>
+        <a href="#approach">Approach</a>
+        <a href="./projects.html">Projects</a>
+        <a class="nav-cta" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-controls="mobile-nav" aria-expanded="false" aria-label="메뉴 열기"><span></span><span></span></button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="모바일 메뉴" hidden>
+      <a href="#home">Home</a><a href="#services">Services</a><a href="#approach">Approach</a><a href="./projects.html">Projects</a><a href="#contact">Contact ↗</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid" aria-hidden="true"></div><div class="hero-orb" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="eyebrow-line"></span> WEB RENEWAL & DEVELOPMENT <span class="status-pulse"></span></div>
+          <h1 id="hero-title">홈페이지를 새롭게,<br><span class="accent">가능성은 더 크게.</span></h1>
+          <p class="hero-copy">첫인상을 바꾸는 디자인부터 더 편리한 사용자 경험까지.<br>오래된 홈페이지를 <strong>지금의 비즈니스에 맞는 웹사이트</strong>로 새롭게 만듭니다.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#services">리뉴얼 서비스 알아보기 <span aria-hidden="true">↗</span></a><a class="button button-outline" href="./projects.html">프로젝트 보기 <span aria-hidden="true">→</span></a></div>
+          <div class="hero-note"><span class="mini-avatar">M.</span><span>안녕하세요, 홈페이지 리뉴얼에 집중하는<br><strong>웹 개발자 MUNIR</strong>입니다.</span></div>
+        </div>
+        <div class="hero-art" aria-label="기존 홈페이지가 새롭고 반응형인 디자인으로 바뀌는 모습을 표현한 그래픽">
+          <div class="art-label-top"><span class="live-dot"></span> WEB EXPERIENCE / REIMAGINED</div>
+          <div class="old-window"><div class="old-bar"><i></i><i></i><i></i><span>BEFORE</span></div><div class="old-nav"></div><div class="old-block"></div><div class="old-row"><span></span><span></span><span></span></div><div class="old-lines"><b></b><b></b><b></b></div></div>
+          <div class="renew-arrow" aria-hidden="true">↗</div>
+          <div class="new-window"><div class="new-window-head"><span class="window-logo">M<span>.</span></span><span class="window-menu">ABOUT &nbsp; WORK &nbsp; CONTACT</span><span class="window-pill">LET'S TALK ↗</span></div><div class="new-window-body"><div class="new-tiny">BEYOND THE ORDINARY</div><div class="new-title">Better<br><em>digital</em><br>experiences.</div><div class="new-copy"></div><div class="new-copy short"></div><div class="new-button">EXPLORE MORE &nbsp; ↗</div></div><div class="window-circle"></div></div>
+          <div class="art-bottom"><span class="art-index">01 — 03</span><span>DESIGN × CODE × EXPERIENCE</span></div>
+        </div>
+      </div>
+      <div class="container scroll-row"><span>SCROLL TO EXPLORE</span><span class="scroll-line" aria-hidden="true"></span><span>01 / INTRODUCTION</span></div>
+    </section>
+
+    <section class="intro-section section-pad" id="about" aria-labelledby="intro-title">
+      <div class="container intro-grid"><div><div class="section-num">01 / WHO I AM</div><h2 id="intro-title" class="section-title">보기 좋은 웹을 넘어,<br><span>목적에 맞는 웹으로.</span></h2></div><div class="intro-side"><p>홈페이지 리뉴얼은 단순히 색상이나 이미지를 바꾸는 작업이 아닙니다. <strong>누가 방문하고, 무엇을 찾고, 어떤 행동을 해야 하는지</strong>를 고민하는 과정이라고 생각합니다.</p><p>기존 사이트의 장점은 살리고, 불편한 흐름은 개선하며, 이후에도 관리하기 쉬운 구조를 지향합니다.</p><div class="intro-chips"><span>UI / UX</span><span>Responsive Web</span><span>Frontend</span><span>Site Renewal</span></div></div></div>
+    </section>
+
+    <section class="services-section section-pad" id="services" aria-labelledby="services-title">
+      <div class="container"><div class="section-heading"><div><div class="section-num">02 / WHAT I DO</div><h2 class="section-title" id="services-title">홈페이지의 변화에 필요한<br><span>핵심 작업들.</span></h2></div><p>브랜드의 인상을 새롭게 하고, 방문자에게 더 자연스러운 경험을 제공하는 데 집중합니다.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-top"><span class="service-no">01</span><span class="service-icon" aria-hidden="true">◫</span></div><h3>홈페이지 리뉴얼</h3><p>기존 사이트의 구조와 디자인을 검토하고, 현재 목적에 맞는 화면으로 새롭게 정리합니다.</p><span class="service-tag">WEBSITE RENEWAL</span></article>
+        <article class="service-card"><div class="service-top"><span class="service-no">02</span><span class="service-icon" aria-hidden="true">▣</span></div><h3>반응형 웹 디자인</h3><p>데스크톱부터 태블릿, 모바일까지 각 화면 크기에서 일관된 사용 경험을 제공합니다.</p><span class="service-tag">RESPONSIVE DESIGN</span></article>
+        <article class="service-card"><div class="service-top"><span class="service-no">03</span><span class="service-icon" aria-hidden="true">⌘</span></div><h3>웹 개발 및 개선</h3><p>사용성과 유지보수를 고려해 화면을 구현하고, 필요한 기능과 콘텐츠를 개선합니다.</p><span class="service-tag">WEB DEVELOPMENT</span></article>
+      </div>
+      <div class="renew-showcase"><div class="renew-text"><div class="small-caption">THE VALUE OF RENEWAL</div><h3>익숙한 홈페이지에도<br><span>새로운 가능성이 있습니다.</span></h3><p>정보를 찾기 쉬운 구조, 정돈된 타이포그래피, 명확한 행동 유도가 더 좋은 첫인상을 만듭니다.</p><a href="#contact">리뉴얼에 대해 이야기하기 <span aria-hidden="true">↗</span></a></div><div class="comparison"><div class="compare-col before"><span class="compare-head">BEFORE</span><div class="before-demo"><div class="b-line"></div><div class="b-box"></div><div class="b-small"></div><div class="b-small"></div></div><span class="compare-caption">복잡한 정보 · 오래된 구성</span></div><div class="compare-divider">→</div><div class="compare-col after"><span class="compare-head">AFTER</span><div class="after-demo"><div class="a-nav"></div><strong>Clear.<br>Simple.<br><em>Better.</em></strong><span class="a-button">EXPLORE ↗</span></div><span class="compare-caption">명확한 메시지 · 현대적인 UI</span></div></div></div>
+    </section>
+
+    <section class="approach-section section-pad" id="approach" aria-labelledby="approach-title"><div class="container"><div class="section-num">03 / HOW I WORK</div><div class="approach-top"><h2 class="section-title" id="approach-title">좋은 결과는<br><span>좋은 과정에서.</span></h2><p>작업의 목적과 범위를 먼저 이해하고, 단계적으로 완성도를 높입니다.</p></div><div class="steps"><div class="step"><span class="step-index">01</span><div><h3>분석과 방향 설정</h3><p>기존 홈페이지의 콘텐츠와 이용 흐름을 살펴 개선 목표를 정리합니다.</p></div><span class="step-arrow">↗</span></div><div class="step"><span class="step-index">02</span><div><h3>화면 구성과 디자인</h3><p>정보 구조, 메뉴, 화면 배치를 설계하고 시각적 방향을 잡습니다.</p></div><span class="step-arrow">↗</span></div><div class="step"><span class="step-index">03</span><div><h3>개발과 반응형 구현</h3><p>디자인을 웹으로 구현하고 다양한 화면 크기에서 점검합니다.</p></div><span class="step-arrow">↗</span></div><div class="step"><span class="step-index">04</span><div><h3>검토와 공개</h3><p>기능, 접근성, 링크를 확인하고 사이트 배포 및 운영 환경을 정리합니다.</p></div><span class="step-arrow">↗</span></div></div></div></section>
+
+    <section class="work-section section-pad" id="work" aria-labelledby="work-title"><div class="container"><div class="work-heading"><div><div class="section-num">04 / SELECTED PROJECTS</div><h2 class="section-title" id="work-title">코드로 구현한<br><span>아이디어와 경험.</span></h2></div><a class="text-link" href="./projects.html">전체 프로젝트 보기 <span aria-hidden="true">↗</span></a></div><div class="work-grid"><a class="work-card work-main" href="./projects.html#bridge-detail"><div class="work-visual bridge-preview"><span class="preview-label">PROJECT 01 / WEB SYSTEM</span><svg viewBox="0 0 600 240" role="img" aria-label="교량과 드론의 그래픽"><path d="M0 154 H600" stroke="#c0f6ec" stroke-width="10"/><path d="M70 155V238M530 155V238" stroke="#8ed7df" stroke-width="18"/><path d="M135 154 Q300 285 465 154" stroke="#91dadb" stroke-width="4" fill="none"/><g stroke="#9fdde1" stroke-width="2"><path d="M170 154V178M200 154V192M230 154V207M260 154V215M300 154V220M340 154V215M370 154V207M400 154V192M430 154V178"/></g><g transform="translate(422 61)" fill="none" stroke="#c1fff0" stroke-width="4"><path d="M-34 -12L-12 0H12L34 -12M-34 12L-12 0H12L34 12"/><rect x="-12" y="-9" width="24" height="18" rx="3"/><circle cx="-41" cy="-16" r="11"/><circle cx="41" cy="-16" r="11"/><circle cx="-41" cy="16" r="11"/><circle cx="41" cy="16" r="11"/></g></svg></div><div class="work-info"><span>WEB APPLICATION · TEAM PROJECT</span><h3>드론 영상 기반<br>교량 점검 업무 지원 시스템</h3><p>교량·점검·유지보수 업무를 연결하는 웹 시스템</p><div class="work-foot"><span>Spring Boot · JavaScript · MySQL</span><b aria-hidden="true">↗</b></div></div></a><a class="work-card work-side" href="./projects.html#epub-detail"><div class="work-visual epub-preview"><span class="preview-label">PROJECT 02 / DEVELOPMENT TOOL</span><div class="book-demo"><div class="book-spine"></div><div class="book-page"><span>EPUB READER</span><i></i><i></i><i></i><i></i><i></i></div></div></div><div class="work-info"><span>WEB TOOL · PERSONAL PROJECT</span><h3>EPUB 웹 뷰어</h3><p>전자책을 브라우저에서 읽기 위한 웹 도구</p><div class="work-foot"><span>HTML · CSS · JavaScript</span><b aria-hidden="true">↗</b></div></div></a></div><p class="project-note">※ 소개된 프로젝트는 개발 역량과 작업 경험을 보여주는 사례이며, 홈페이지 리뉴얼 고객 사례를 의미하지 않습니다.</p></div></section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="container contact-wrap"><div class="contact-glow" aria-hidden="true"></div><div class="section-num">05 / LET'S CONNECT</div><h2 id="contact-title">홈페이지에 변화가<br>필요하신가요<span>?</span></h2><p>현재 사이트의 고민이나 새롭게 만들고 싶은 방향을 들려주세요.<br>작은 질문부터 프로젝트 제안까지 편하게 연락하실 수 있습니다.</p><a class="contact-email" href="mailto:contact@munir.cloud?subject=MUNIR%20%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EB%A6%AC%EB%89%B4%EC%96%BC%20%EB%AC%B8%EC%9D%98">contact@munir.cloud <span aria-hidden="true">↗</span></a><div class="contact-actions"><a class="button button-primary" href="mailto:contact@munir.cloud?subject=MUNIR%20%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EB%A6%AC%EB%89%B4%EC%96%BC%20%EB%AC%B8%EC%9D%98">이메일로 문의하기 <span aria-hidden="true">↗</span></a><button class="copy-email" type="button" data-copy-email="contact@munir.cloud">주소 복사 <span aria-hidden="true">⧉</span></button></div><p class="contact-tip">이메일 버튼을 누르면 기기에 연결된 메일 앱이 열립니다.</p></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="footer-brand" href="#home">M<span>.</span> <small>MUNIR</small></a><p>디자인과 개발, 그 사이의 더 좋은 경험.</p><div class="footer-links"><a href="./projects.html">Projects</a><a href="mailto:contact@munir.cloud">Email</a><a href="#home">Back to top ↑</a></div><span class="copyright">© <span id="year">2026</span> MUNIR.</span></div></footer>
 </body>
 </html>
